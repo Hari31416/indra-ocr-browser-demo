@@ -30,13 +30,13 @@ importers:
         specifier: ^1.82.0
         version: 1.82.0(@types/react@19.3.3)(react@19.3.1)
       onnxruntime-web:
-        specifier: ^1.31.1
+        specifier: 1.31.1
         version: 1.31.1
       pdfjs-dist:
         specifier: ^6.5.438
         version: 6.5.438
       pyodide:
-        specifier: ^314.0.8
+        specifier: 314.0.8
         version: 314.0.8
       react:
         specifier: ^19.3.1
