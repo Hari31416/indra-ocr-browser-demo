@@ -49,7 +49,8 @@ export function Dropzone({ onFile, onSample }: Props) {
       </button>
       <p className="mt-6 max-w-md text-xs text-muted-foreground">
         Reads printed text, tables, LaTeX math and handwriting in 80+ languages. Handwriting, complex tables and
-        degraded scans remain difficult.
+        degraded scans remain difficult. Pictures and figures are not extracted: the released detector has no picture
+        output, so they are left out of the Markdown.
       </p>
       <input
         ref={input}

@@ -21,6 +21,12 @@ There is no JavaScript port of Indra. The demo runs the **real, unmodified Pytho
 - PDFs are rendered with [pdf.js](https://mozilla.github.io/pdf.js/) at 200 dpi and handed to Indra as grayscale pages,
   the same input Indra's own PDF loader produces. A PDF's text layer is not used: every page is OCR'd.
 
+## Pictures
+
+Pictures and figures are not extracted. The Indra code can write `![](picture-k)` for picture regions, but it needs a
+fourth ("picture") channel from `det.onnx`, and the released detector (v1.2.0, same file on `main`) has only three, so no
+picture is ever detected and the Markdown simply omits them. Captions are still read as text.
+
 ## Browser support
 
 Needs WebAssembly JSPI: current Chrome and Edge. Browsers without it show an explanatory message. Everything runs on one
